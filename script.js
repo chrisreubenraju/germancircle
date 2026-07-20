@@ -167,6 +167,8 @@ function initTestimonials() {
 }
 
 function initParallax() {
+  if (window.matchMedia('(max-width: 768px)').matches) return;
+
   window.addEventListener('mousemove', (event) => {
     const x = (event.clientX / window.innerWidth - 0.5) * 10;
     const y = (event.clientY / window.innerHeight - 0.5) * 10;
@@ -182,6 +184,8 @@ function initParallax() {
 }
 
 function initCursorGlow() {
+  if (window.matchMedia('(max-width: 768px)').matches) return;
+
   window.addEventListener('mousemove', (event) => {
     cursorGlow.style.opacity = '1';
     cursorGlow.style.left = `${event.clientX}px`;
@@ -194,6 +198,8 @@ function initCursorGlow() {
 }
 
 function initMagneticButtons() {
+  if (window.matchMedia('(max-width: 768px)').matches) return;
+
   document.querySelectorAll('.btn--magnetic').forEach((button) => {
     button.addEventListener('mousemove', (event) => {
       const rect = button.getBoundingClientRect();
